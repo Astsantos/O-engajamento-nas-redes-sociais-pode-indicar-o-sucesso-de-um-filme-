@@ -37,7 +37,7 @@ Também são feitos o teste de Kruskal-Wallis (bilheteria por faixa de curtidas:
 Três bases públicas do Kaggle, baixadas automaticamente pelo código com a biblioteca `kagglehub`. Nenhum registro foi duplicado artificialmente.
 
 | Base | Identificação (Kaggle) | Link da base | Registros e variáveis |
-|---|---|---|---|---|
+|---|---|---|---|
 | IMDb 5000 Movie Dataset | `carolzhangdc/imdb-5000-movie-dataset` | https://www.kaggle.com/datasets/carolzhangdc/imdb-5000-movie-dataset | 5.043 registros, 28 colunas |
 | Movies YouTube Trailers & Sentiment | `dineshvasired/movies-youtube-trailers-and-sentiment-dinesh-dinesh` | https://www.kaggle.com/datasets/dineshvasired/movies-youtube-trailers-and-sentiment-dinesh-dinesh | Filmes com trailer no YouTube e favorabilidade dos comentários |
 | IMDb Dataset of 50K Movie Reviews | `lakshmi25npathi/imdb-dataset-of-50k-movie-reviews` | https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews | 50.000 registros, 2 colunas (texto e sentimento) |
