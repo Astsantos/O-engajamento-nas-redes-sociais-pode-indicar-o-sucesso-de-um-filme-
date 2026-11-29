@@ -39,12 +39,11 @@ Três bases públicas do Kaggle, baixadas automaticamente pelo código com a bib
 | Base | Identificação (Kaggle) | Link da base | Arquivo usado | Registros e variáveis |
 |---|---|---|---|---|
 | IMDb 5000 Movie Dataset | `carolzhangdc/imdb-5000-movie-dataset` | https://www.kaggle.com/datasets/carolzhangdc/imdb-5000-movie-dataset | `movie_metadata.csv` | 5.043 registros, 28 colunas |
-| Movies YouTube Trailers & Sentiment | `dineshvasired/movies-youtube-trailers-and-sentiment-dinesh-dinesh` | https://www.kaggle.com/datasets/dineshvasired/movies-youtube-trailers-and-sentiment-dinesh-dinesh | **[preencher: nome do .csv]** | **[preencher]** registros, **[preencher]** colunas |
-| IMDb Dataset of 50K Movie Reviews | `lakshmi25npathi/imdb-dataset-of-50k-movie-reviews` | https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews | **[preencher: nome do .csv]** | 50.000 registros, 2 colunas (texto e sentimento) |
+| Movies YouTube Trailers & Sentiment | `dineshvasired/movies-youtube-trailers-and-sentiment-dinesh-dinesh` | https://www.kaggle.com/datasets/dineshvasired/movies-youtube-trailers-and-sentiment-dinesh-dinesh | 
+| IMDb Dataset of 50K Movie Reviews | `lakshmi25npathi/imdb-dataset-of-50k-movie-reviews` | https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews | 50.000 registros, 2 colunas (texto e sentimento) |
 
-- **Data de acesso:** **[preencher: dd/mm/aaaa]**
-- **Versão utilizada:** a mais recente de cada dataset na data de acesso (o `kagglehub` baixa a última versão e mostra o número dela no caminho da pasta, por exemplo `.../versions/N`). **[preencher: número da versão de cada base]**
-- **Tamanho total dos arquivos:** **[preencher] MB**
+- **Data de acesso:** **[17/09/2026]**
+- **Versão utilizada:** a mais recente de cada dataset **
 - **Volume efetivamente processado:** todos os registros das três bases passam pela limpeza e pela integração. As análises estatísticas usam a base final cruzada (IMDb + YouTube), com 642 filmes, e as de resenhas usam os filmes citados em pelo menos 3 resenhas.
 
 Os arquivos de dados não ficam no repositório. Eles são baixados direto do Kaggle pelo código (veja a seção 5).
@@ -55,6 +54,7 @@ Os arquivos de dados não ficam no repositório. Eles são baixados direto do Ka
 Projeto-redes-sociais/
 ├── README.md                        Este arquivo
 ├── requirements.txt                 Dependências do projeto
+├── Projeto_Redes_Sociais_AV3.ipynb  Notebook do Google Colab (versão executada)
 ├── projeto_redes_sociais_av3.py     Código completo da análise (exportado do notebook)
 ├── ProjetofinalAV3.py               Painel interativo em Streamlit
 ├── resultados/                      Tabelas e gráficos que sustentam a análise
@@ -71,7 +71,7 @@ Relação entre resultados e código:
 
 | Arquivo de resultado | Gerado em |
 |---|---|
-| `filmes_limpo.csv` | `projeto_redes_sociais_av3.py`, seção 2 (Limpeza dos dados) |
+| `filmes_limpo.csv` | seção 2 (Limpeza dos dados) |
 | `filmes_final.csv` | seção 5 (Integração IMDb + YouTube) |
 | `filmes_final_reviews.csv` | seção 6 (Resenhas) |
 | `resultados_hipoteses.csv` | seção 9 (Teste das hipóteses) |
@@ -81,44 +81,25 @@ Relação entre resultados e código:
 
 ## 5. Como obter os dados e executar
 
+O projeto foi desenvolvido e executado no **Google Colab**, e essa é a forma recomendada de reproduzi-lo.
+
 ### Ambiente
 
-- Python **[preencher: versão, por exemplo 3.11]**
-- Bibliotecas: pandas, numpy, matplotlib, seaborn, scipy, kagglehub e streamlit (painel). Versões em `requirements.txt`.
+- Plataforma: Google Colab
+- Bibliotecas: pandas, numpy, matplotlib, seaborn, scipy e kagglehub (análise) e streamlit (painel). Versões em `requirements.txt`.
 
-### Passo a passo
+### Passo a passo no Colab
 
-1. Clone o repositório e entre na pasta:
-
-   ```bash
-   git clone https://github.com/Astsantos/Projeto-redes-sociais.git
-   cd Projeto-redes-sociais
-   ```
-
-2. Instale as dependências:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. Configure o acesso ao Kaggle (necessário para o `kagglehub` baixar os datasets). Use uma destas opções:
-   - Rodar `kagglehub.login()` e informar usuário e token; ou
-   - Definir a variável de ambiente `KAGGLE_API_TOKEN`; no Colab, guardar o token em **Secrets** com esse nome; ou
-   - Colocar o arquivo `kaggle.json` em `~/.kaggle/`.
-
-   Se o download falhar, abra a página de cada dataset (links na seção 3) e aceite os termos de uso.
-
-4. Execute a análise. O código é um notebook exportado, e as seções dependem das variáveis criadas nas anteriores, então elas devem rodar **nesta ordem**. A forma mais simples é abrir o notebook no Google Colab (link no início deste README) e usar **Ambiente de execução > Executar tudo**. Para rodar localmente:
-
-   ```bash
-   python projeto_redes_sociais_av3.py
-   ```
-
-   Para ver as tabelas e os gráficos, use Jupyter ou o Colab.
+1. Abra o notebook pelo link do Colab no início deste README e use **Arquivo > Salvar uma cópia no Drive**.
+2. Crie um token de API no Kaggle (conta no Kaggle > Settings > API > Create New Token).
+3. No Colab, abra **Secrets** (ícone de chave, à esquerda), crie um segredo chamado `KAGGLE_API_TOKEN` com o valor do token e ative **Notebook access**.
+4. Se aparecer erro de módulo ausente, rode `!pip install kagglehub` em uma célula nova. Se o download falhar, abra a página de cada dataset (links na seção 3) e aceite os termos de uso.
+5. Execute o notebook com **Ambiente de execução > Executar tudo**. As seções dependem das variáveis criadas nas anteriores, então devem rodar na ordem da tabela abaixo.
+6. Os arquivos gerados (CSVs) ficam no armazenamento temporário do Colab e somem quando a sessão termina. Baixe os arquivos pelo painel de arquivos (pasta à esquerda) para guardá-los.
 
 ### Ordem de execução do código
 
-| Ordem | Seção em `projeto_redes_sociais_av3.py` | O que faz |
+| Ordem | Seção do notebook | O que faz |
 |---|---|---|
 | 1 | 0. Configuração e funções de apoio | Importa as bibliotecas e define as funções |
 | 2 | Carregamento do IMDb | Baixa `movie_metadata.csv` e descreve a base |
