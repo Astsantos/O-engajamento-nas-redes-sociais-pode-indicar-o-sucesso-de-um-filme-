@@ -39,12 +39,11 @@ Três bases públicas do Kaggle, baixadas automaticamente pelo código com a bib
 | Base | Identificação (Kaggle) | Link da base | Arquivo usado | Registros e variáveis |
 |---|---|---|---|---|
 | IMDb 5000 Movie Dataset | `carolzhangdc/imdb-5000-movie-dataset` | https://www.kaggle.com/datasets/carolzhangdc/imdb-5000-movie-dataset | `movie_metadata.csv` | 5.043 registros, 28 colunas |
-| Movies YouTube Trailers & Sentiment | `dineshvasired/movies-youtube-trailers-and-sentiment-dinesh-dinesh` | https://www.kaggle.com/datasets/dineshvasired/movies-youtube-trailers-and-sentiment-dinesh-dinesh | Filmes com trailer no YouTube e favorabilidade dos comentários 
-(proporção de opiniões positivas) |
+| Movies YouTube Trailers & Sentiment | `dineshvasired/movies-youtube-trailers-and-sentiment-dinesh-dinesh` | https://www.kaggle.com/datasets/dineshvasired/movies-youtube-trailers-and-sentiment-dinesh-dinesh | Filmes com trailer no YouTube e favorabilidade dos comentários |
 | IMDb Dataset of 50K Movie Reviews | `lakshmi25npathi/imdb-dataset-of-50k-movie-reviews` | https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews | 50.000 registros, 2 colunas (texto e sentimento) |
 
 - **Data de acesso:** **[17/09/2026]**
-- **Versão utilizada:** a mais recente de cada dataset **
+- **Versão utilizada:** a mais recente de cada dataset 
 - **Volume efetivamente processado:** todos os registros das três bases passam pela limpeza e pela integração. As análises estatísticas usam a base final cruzada (IMDb + YouTube), com 642 filmes, e as de resenhas usam os filmes citados em pelo menos 3 resenhas.
 
 Os arquivos de dados não ficam no repositório. Eles são baixados direto do Kaggle pelo código (veja a seção 5).
