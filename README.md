@@ -4,7 +4,8 @@ Projeto de análise de dados em Python, desenvolvido no Centro Universitário Jo
 
 - **Notebook (Google Colab):** https://colab.research.google.com/drive/1I_TqSE-komfZLF2fPdnMaT--ynqaXMA0?usp=sharing
 - **Painel interativo (Streamlit):** https://projeto-redes-sociais-eel8yexmtjjn83vluunxaz.streamlit.app/
-- **Vídeo de apresentação:** **_**
+- **Vídeo de apresentação:** _
+- **GitHub:** https://github.com/Astsantos/O-engajamento-nas-redes-sociais-pode-indicar-o-sucesso-de-um-filme-/tree/main
 
 ## 1. Objetivo
 
@@ -39,24 +40,25 @@ Três bases públicas do Kaggle, baixadas automaticamente pelo código com a bib
 | Base | Identificação (Kaggle) | Link da base | Registros e variáveis |
 |---|---|---|---|
 | IMDb 5000 Movie Dataset | `carolzhangdc/imdb-5000-movie-dataset` | https://www.kaggle.com/datasets/carolzhangdc/imdb-5000-movie-dataset | 5.043 registros, 28 colunas |
-| Movies YouTube Trailers & Sentiment | `dineshvasired/movies-youtube-trailers-and-sentiment-dinesh-dinesh` | https://www.kaggle.com/datasets/dineshvasired/movies-youtube-trailers-and-sentiment-dinesh-dinesh | Carregada via Kaggle (sem total fixo nos comentários) |
+| Movies YouTube Trailers & Sentiment | `dineshvasired/movies-youtube-trailers-and-sentimentdinesh-dinesh` | https://www.kaggle.com/datasets/dineshvasired/movies-youtube-trailers-and-sentimentdinesh-dinesh | 1.105 registros, 18 colunas |
 | IMDb Dataset of 50K Movie Reviews | `lakshmi25npathi/imdb-dataset-of-50k-movie-reviews` | https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews | 50.000 registros, 2 colunas (texto e sentimento) |
 
-- **Data de acesso:** **[17/09/2026]**
-- **Versão utilizada:** a mais recente de cada dataset 
-- **Volume de dados:** Ao todo, após a limpeza, temos 54.701 dados com 4.059 do IMDb 5000 Movie Dataset, 642 filmes únicos após integração do IMDb 5000 Movie Dataset com o Movies YouTube Trailers & Sentiment e 50.000 do IMDb Dataset of 50K Movie Reviews processada por completo na limpeza e na busca de menções para gerar rev_mencoes e rev_pct_positivo.
-- todos os registros das três bases passam pela limpeza e pela integração. As análises estatísticas usam a base final cruzada (IMDb + YouTube), com 642 filmes, e as de resenhas usam os filmes citados em pelo menos 3 resenhas.
+- **Data de acesso:** 17/09/2026
+- **Versão utilizada:** a mais recente de cada dataset
+- **Tamanho aproximado dos arquivos:** ~68 MB no total (~1,5 MB do IMDb 5000, ~400 KB do YouTube e ~66 MB do IMDb 50K Reviews).
+- **Volume de dados:** Ao todo, após a limpeza, temos 54.701 dados com 4.059 do IMDb 5000 Movie Dataset, 642 filmes únicos após integração do IMDb 5000 Movie Dataset com o Movies YouTube Trailers & Sentiment e 50.000 do IMDb Dataset of 50K Movie Reviews processada por completo na limpeza e na busca de menções para gerar `rev_mencoes` e `rev_pct_positivo`.
+- Todos os registros das três bases passam pela limpeza e pela integração. As análises estatísticas usam a base final cruzada (IMDb + YouTube), com 642 filmes, e as de resenhas usam os filmes citados em pelo menos 3 resenhas.
 
 ## 4. Organização dos arquivos
 
 ```
 Projeto-redes-sociais/
-├── README.md                        Este arquivo
-├── requirements.txt                 Dependências do projeto
+├── O engajamento nas redes sociais pode indicar o sucesso de um filme?  Apresentação em PDF
 ├── Projeto_Redes_Sociais_AV3.ipynb  Notebook do Google Colab (versão executada)
+├── README.md                        Este arquivo
+├── Resultados_AV3_Redes_Sociais.ipynb  Exibe todas as tabelas, gráficos e saídas dos testes
 ├── projeto_redes_sociais_av3.py     Código completo da análise (exportado do notebook)
-├── ProjetofinalAV3.py               Painel interativo em Streamlit
-└── .devcontainer/                   Configuração do ambiente de desenvolvimento
+
 ```
 
 ## 5. Como obter os dados e executar
@@ -108,6 +110,21 @@ Correlação de Spearman na base final (642 filmes). O n varia porque cada teste
 
 Medianas de bilheteria por faixa de curtidas: 22.494.487 (baixo), 35.287.108 (médio) e 76.601.390 (alto).
 
+### Notebook consolidado de resultados (`Resultados_AV3_Redes_Sociais.ipynb`)
+
+| Saída no notebook de resultados | Tipo | O que apresenta | Relação com o código principal |
+|---|---|---|---|
+| **Resultado 1** | Tabela | Dicionário das 28 colunas originais do IMDb 5000 (tipos e % de ausentes) | Seção 1 — `descrever_base()` |
+| **Resultado 2** | Saída + Tabelas | Verificação pós-limpeza (5.043 → 4.059 filmes), maiores orçamentos (filtro EUA), estatísticas descritivas e amostra | Seções 2 e 3 — `limpar_dados()` |
+| **Resultado 3** | Gráficos | Histogramas de distribuição e matriz de correlação (Spearman) na base IMDb limpa | Seção 3 — Exploração inicial |
+| **Resultado 4** | Saída + Tabelas | Dicionário do YouTube, resumo da integração (642 filmes únicos), estatísticas descritivas e amostra | Seções 4 e 5 — `limpar_youtube()` e `juntar_imdb_youtube()` |
+| **Resultado 5** | Gráficos | Histogramas e matriz de correlação (Spearman) da base integrada IMDb + YouTube | Seção 5 — Integração IMDb + YouTube |
+| **Resultado 6** | Saída + Tabelas + Gráficos | Volume de resenhas (50K), tamanho por sentimento, top 10 filmes citados e gráficos de sentimento/palavras | Seção 6 — `limpar_reviews()` e `contar_mencoes()` |
+| **Resultado 7** | Gráficos | Dispersão curtidas × bilheteria (log10), sentimento YouTube × nota/bilheteria e boxplot por faixas de engajamento | Seção 8 — `grafico_dispersao()`, `grafico_sentimento()` e `grafico_faixas()` |
+| **Resultado 8** | Tabela + Gráfico | Testes de Spearman para H1 a H6 (`n`, `rho`, `p-valor`, força e veredito) e gráfico de barras | Seção 9 — `testar_hipoteses()` e `grafico_resultados()` |
+| **Resultado 9** | Tabela + Saída | Medianas de bilheteria por faixa, teste de Kruskal-Wallis e correlação parcial controlando o orçamento | Seção 9 — `teste_faixas()` e `correlacao_parcial_spearman()` |
+| **Resultado 10** | Saída | Veredito consolidado das hipóteses e resposta automática à pergunta principal | Seção 10 — `escrever_conclusao()` |
+
 **Resposta à pergunta de pesquisa:** o engajamento nas redes sociais é um indicador parcial do sucesso de um filme, principalmente de bilheteria, mas não o determina sozinho. Correlação não significa causalidade.
 
 ## 7. Limitações
@@ -116,4 +133,4 @@ Medianas de bilheteria por faixa de curtidas: 22.494.487 (baixo), 35.287.108 (m�
 - A maior parte dos filmes é de 2006 a 2012, e as curtidas do Facebook foram medidas em um único momento.
 - A página do filme no Facebook só existe para cerca de metade dos filmes, e o orçamento só foi considerado para filmes dos EUA.
 - A ligação das resenhas com os filmes é feita pelo título no texto, o que gera erros. Só 2 filmes atingiram o mínimo de 3 resenhas, o que impediu o teste da H6.
-- A base principal tem 5.043 registros, abaixo da referência de 50.000 do enunciado.
+- Embora o volume total somado das três bases ultrapasse 56.000 registros (atendendo à referência de 50.000 do enunciado), a base principal de filmes (IMDb 5000) possui 5.043 registros e o recorte integrado final com o YouTube fica em 642 filmes.
