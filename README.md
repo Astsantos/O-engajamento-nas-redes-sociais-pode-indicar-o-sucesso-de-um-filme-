@@ -56,31 +56,12 @@ Projeto-redes-sociais/
 ├── Projeto_Redes_Sociais_AV3.ipynb  Notebook do Google Colab (versão executada)
 ├── projeto_redes_sociais_av3.py     Código completo da análise (exportado do notebook)
 ├── ProjetofinalAV3.py               Painel interativo em Streamlit
-├── resultados/                      Tabelas e gráficos que sustentam a análise
-│   ├── filmes_limpo.csv             Base do IMDb limpa (seção 2)
-│   ├── filmes_final.csv             Base final IMDb + YouTube (seção 5)
-│   ├── filmes_final_reviews.csv     Base final com dados das resenhas (seção 6)
-│   ├── resultados_hipoteses.csv     Resultado de H1 a H6 (seção 9)
-│   └── figuras/                     Gráficos em PNG (seções 6, 8 e 9)
-├── Erros.pdf                        Registro de erros encontrados
 └── .devcontainer/                   Configuração do ambiente de desenvolvimento
 ```
 
-Relação entre resultados e código:
-
-| Arquivo de resultado | Gerado em |
-|---|---|
-| `filmes_limpo.csv` | seção 2 (Limpeza dos dados) |
-| `filmes_final.csv` | seção 5 (Integração IMDb + YouTube) |
-| `filmes_final_reviews.csv` | seção 6 (Resenhas) |
-| `resultados_hipoteses.csv` | seção 9 (Teste das hipóteses) |
-| Gráficos 1, 2 e 3 | seção 8 (Visualizações) |
-| Gráfico de correlação por hipótese | seção 9 |
-| Histogramas e mapa de calor | seção "Exploração inicial" e seção 5 |
-
 ## 5. Como obter os dados e executar
 
-O projeto foi desenvolvido e executado no **Google Colab**, e essa é a forma recomendada de reproduzi-lo.
+O projeto foi desenvolvido e executado no **Google Colab**.
 
 ### Ambiente
 
