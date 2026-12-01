@@ -44,7 +44,7 @@ Três bases públicas do Kaggle, baixadas automaticamente pelo código com a bib
 
 - **Data de acesso:** **[17/09/2026]**
 - **Versão utilizada:** a mais recente de cada dataset 
-- **Volume efetivamente processado:** Ao todo, após a limpeza, temos 54.701 dados com 4.059 do IMDb 5000 Movie Dataset, 642 filmes únicos após integração do IMDb 5000 Movie Dataset com o Movies YouTube Trailers & Sentiment e 50.000 do IMDb Dataset of 50K Movie Reviews processada por completo na limpeza e na busca de menções para gerar rev_mencoes e rev_pct_positivo.
+- **Volume de dados:** Ao todo, após a limpeza, temos 54.701 dados com 4.059 do IMDb 5000 Movie Dataset, 642 filmes únicos após integração do IMDb 5000 Movie Dataset com o Movies YouTube Trailers & Sentiment e 50.000 do IMDb Dataset of 50K Movie Reviews processada por completo na limpeza e na busca de menções para gerar rev_mencoes e rev_pct_positivo.
 - todos os registros das três bases passam pela limpeza e pela integração. As análises estatísticas usam a base final cruzada (IMDb + YouTube), com 642 filmes, e as de resenhas usam os filmes citados em pelo menos 3 resenhas.
 
 ## 4. Organização dos arquivos
