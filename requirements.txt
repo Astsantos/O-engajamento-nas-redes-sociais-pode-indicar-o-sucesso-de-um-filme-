@@ -1,7 +1,0 @@
-streamlit>=1.67
-pandas
-numpy
-matplotlib
-seaborn
-scipy
-kagglehub
