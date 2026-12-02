@@ -53,9 +53,13 @@ Três bases públicas do Kaggle, baixadas automaticamente pelo código com a bib
 
 ```
 Projeto-redes-sociais/
+├── Erros.pdf                        Erros que Igor colocou no código
 ├── O engajamento nas redes sociais pode indicar o sucesso de um filme?  Apresentação em PDF
 ├── Projeto_Redes_Sociais_AV3.ipynb  Notebook do Google Colab (versão executada)
+├── ProjetofinalAV3                  Arquivo Streamlit
 ├── README.md                        Este arquivo
+├── Relatorio_AV3_Big_Data            Relatório
+├── Relatorio_AV3_Sistemas Especialistas  Relatório
 ├── Resultados_AV3_Redes_Sociais.ipynb  Exibe todas as tabelas, gráficos e saídas dos testes
 ├── projeto_redes_sociais_av3.py     Código completo da análise (exportado do notebook)
 
