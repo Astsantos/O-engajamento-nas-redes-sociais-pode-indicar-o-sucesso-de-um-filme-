@@ -3,7 +3,7 @@
 Projeto de análise de dados em Python, desenvolvido no Centro Universitário Jorge Amado (UNIJORGE) para as disciplinas **Análises de Negócios com Uso de Big Data** (AV3, curso de Ciências da Computação) e **Sistemas Especialistas** (AV3).
 
 - **Notebook (Google Colab):** https://colab.research.google.com/drive/1I_TqSE-komfZLF2fPdnMaT--ynqaXMA0?usp=sharing
-- **Painel interativo (Streamlit):** https://projeto-redes-sociais-eel8yexmtjjn83vluunxaz.streamlit.app/
+- **Painel interativo (Streamlit):** https://fsivbhyvtdjyatkbs9xkvb.streamlit.app/
 - **Vídeo de apresentação:** https://youtu.be/yOnYezWFz-s
 - **GitHub:** https://github.com/Astsantos/O-engajamento-nas-redes-sociais-pode-indicar-o-sucesso-de-um-filme-/tree/main
 
