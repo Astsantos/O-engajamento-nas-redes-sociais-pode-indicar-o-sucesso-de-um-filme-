@@ -62,6 +62,7 @@ Projeto-redes-sociais/
 ├── Relatorio_AV3_Sistemas Especialistas  Relatório de Igor
 ├── Resultados_AV3_Redes_Sociais.ipynb  Exibe todas as tabelas, gráficos e saídas dos testes
 ├── projeto_redes_sociais_av3.py     Código completo da análise (exportado do notebook)
+├── requirements.txt                 Para o Streamlit rodar
 
 ```
 
